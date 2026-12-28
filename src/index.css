@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  /* Stitch color system */
+  --color-primary: #93000B;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #B91C1C;
+  --color-on-primary-container: #FFCDC7;
+
+  --color-secondary: #006A61;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #86F2E4;
+  --color-on-secondary-container: #006F66;
+
+  --color-tertiary: #00497F;
+  --color-on-tertiary: #FFFFFF;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+
+  --color-surface: #FBF9F5;
+  --color-surface-dim: #DBDAD6;
+  --color-surface-bright: #FBF9F5;
+  --color-surface-lowest: #FFFFFF;
+  --color-surface-low: #F5F3EF;
+  --color-surface-container: #EFEEEA;
+  --color-surface-high: #EAE8E4;
+  --color-surface-highest: #E4E2DE;
+  --color-surface-variant: #FFDAD6;
+
+  --color-ink: #1B1C1A;
+  --color-ink-muted: #5B403D;
+  --color-outline: #8F6F6C;
+  --color-outline-variant: #E4BEB9;
+
+  /* Typography families */
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Commissioner", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing rhythm */
+  --spacing-section: 4rem;
+  --spacing-page-margin: 1.5rem;
+
+  /* Transition tokens */
+  --ease-state: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    margin: 0;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

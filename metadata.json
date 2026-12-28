@@ -1,0 +1,6 @@
+{
+  "name": "Frame & Deal",
+  "description": "Creator production and brand sponsorship agency connecting top channels with vetted brand budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
